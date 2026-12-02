@@ -7,7 +7,7 @@ Find relevant passages. Follow policy relationships. Inspect the evidence.
 
 **Python · FastAPI · Pydantic · FAISS · Neo4j · Sentence Transformers**
 
-[Quickstart](#quickstart) · [Demo](#see-the-difference) · [Architecture](#how-it-works) · [Evaluation](#measured-results) · [Reviewer walkthrough](LEON_WALKTHROUGH.md)
+[Quickstart](#quickstart) · [Demo](#see-the-difference) · [Architecture](#how-it-works) · [Evaluation](#measured-results)
 
 </div>
 
@@ -60,7 +60,7 @@ python -m clinical_rag.cli ask "What is the appeal deadline for Lumen patch?"
 python -m clinical_rag.cli walkthrough
 ```
 
-For an immediate review without installation, read the [captured walkthrough](reports/walkthrough.txt), [sample API response](reports/api-response.json), or [reviewer guide](LEON_WALKTHROUGH.md).
+For an immediate review without installation, read the [captured walkthrough](reports/walkthrough.txt) or [sample API response](reports/api-response.json).
 
 ## Quickstart
 
@@ -275,3 +275,4 @@ This project demonstrates an inspectable retrieval workflow, not a production cl
 Built by [Chekridhar Reddy](https://github.com/chekrireddy) as an independent synthetic portfolio project.
 
 Implementation references: [Sentence Transformers](https://sbert.net/docs/package_reference/sentence_transformer/model.html) · [Neo4j Python driver](https://neo4j.com/docs/python-manual/current/) · [FAISS](https://github.com/facebookresearch/faiss)
+

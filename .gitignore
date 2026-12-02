@@ -6,3 +6,7 @@ artifacts/
 *.pyc
 
 .runtime/
+
+# Generated local server logs
+*.log
+

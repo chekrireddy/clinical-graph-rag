@@ -28,20 +28,16 @@ real graph contents, alias traversal, two-hop version/related-section traversal,
 obsolete policy rejection, missing evidence, case isolation, exact citations,
 and API validation.
 
-The first live smoke check encountered the build environment's SOCKS proxy.
-The local-only check now explicitly ignores proxy environment variables.
-The complete verification script was rerun successfully after that change.
-
 ## Verification limits
 
 Docker is unavailable in the build environment, so compose.yaml was not run.
 Native Neo4j, not an in-memory mock, was used for all integration tests.
-macOS and Windows/WSL were not tested. No deployed service or repository was
-published. No LLM, clinical validity, production accuracy, latency, or scalability
-claim has been tested.
+macOS and Windows/WSL were not tested. No hosted deployment, LLM, clinical
+validity, production accuracy, latency, or scalability claim has been tested.
 
 Four warnings originate in upstream Starlette/AnyIO and FAISS SWIG bindings;
 they are preserved in tests.txt rather than hidden.
 
 All retrieval metrics are from the synthetic development fixtures. They do not
 represent employer or production results.
+

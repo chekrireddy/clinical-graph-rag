@@ -1,0 +1,31 @@
+{
+  "aliases": {
+    "lumen patch": "lp17",
+    "lp-17": "lp17",
+    "cedar sleeve": "cedar",
+    "case a": "case-a",
+    "case b": "case-b"
+  },
+  "links": [
+    [
+      "policy-lp:2025:submission",
+      "REPLACED_BY",
+      "policy-lp:2026:scope"
+    ],
+    [
+      "policy-lp:2026:scope",
+      "RELATED",
+      "policy-lp:2026:r2"
+    ],
+    [
+      "policy-lp:2026:scope",
+      "RELATED",
+      "policy-lp:2026:a4"
+    ],
+    [
+      "glossary:1:alias",
+      "RELATED",
+      "policy-lp:2026:scope"
+    ]
+  ]
+}

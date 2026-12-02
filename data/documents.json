@@ -1,0 +1,129 @@
+[
+  {
+    "doc_id": "policy-lp",
+    "version": "2025",
+    "kind": "policy",
+    "entity": "lp17",
+    "current": false,
+    "sections": [
+      {
+        "key": "submission",
+        "topic": "requirements",
+        "text": "Lumen patch prior authorization required documents: submit a referral letter only. This fictional policy is superseded by the 2026 edition."
+      }
+    ]
+  },
+  {
+    "doc_id": "policy-lp",
+    "version": "2026",
+    "kind": "policy",
+    "entity": "lp17",
+    "current": true,
+    "sections": [
+      {
+        "key": "scope",
+        "topic": "scope",
+        "text": "LP-17 review packet. This edition replaces the 2025 edition. Refer to section R2 for the attachment checklist and section A4 for the resubmission route."
+      },
+      {
+        "key": "r2",
+        "topic": "requirements",
+        "text": "Section R2. The submission packet must contain a signed encounter summary and a seven-day observation log. These are fictional document requirements, not clinical criteria."
+      },
+      {
+        "key": "a4",
+        "topic": "appeal",
+        "text": "Section A4. For a resubmission, attach the original packet reference and a corrected attachment checklist. This excerpt contains no deadline."
+      }
+    ]
+  },
+  {
+    "doc_id": "note-demo-a",
+    "version": "1",
+    "kind": "clinical_note",
+    "entity": "case-a",
+    "current": true,
+    "sections": [
+      {
+        "key": "visit",
+        "topic": "findings",
+        "text": "Patient: Avery Example; MRN: SYN-0042; DOB: 1988-04-12; Email: avery@example.invalid; Phone: 202-555-0142;\nFictional case A: the encounter note records intermittent tiredness and a completed observation log. No diagnosis or treatment recommendation is provided."
+      }
+    ]
+  },
+  {
+    "doc_id": "form-demo-a",
+    "version": "1",
+    "kind": "prior_authorization",
+    "entity": "case-a",
+    "current": true,
+    "sections": [
+      {
+        "key": "attachments",
+        "topic": "attachments",
+        "text": "Patient: Avery Example; Member ID: FAKE-7788; Address: 42 Imaginary Lane;\nFictional case A requests LP-17 document review. Attached: signed encounter summary. Missing: seven-day observation log. This form records attachment status, not eligibility."
+      }
+    ]
+  },
+  {
+    "doc_id": "policy-cedar",
+    "version": "2026",
+    "kind": "policy",
+    "entity": "cedar",
+    "current": true,
+    "sections": [
+      {
+        "key": "submission",
+        "topic": "requirements",
+        "text": "Cedar sleeve prior authorization required documents: submit a measurement worksheet and a signed referral. Fictional administrative checklist only."
+      },
+      {
+        "key": "appeal",
+        "topic": "appeal",
+        "text": "Cedar sleeve resubmission packet: attach a corrected measurement worksheet and the original reference number."
+      }
+    ]
+  },
+  {
+    "doc_id": "note-demo-b",
+    "version": "1",
+    "kind": "clinical_note",
+    "entity": "case-b",
+    "current": true,
+    "sections": [
+      {
+        "key": "visit",
+        "topic": "findings",
+        "text": "Patient: Jordan Fiction; MRN: SYN-0088;\nFictional case B: the encounter note records a routine follow-up and no new reported concerns."
+      }
+    ]
+  },
+  {
+    "doc_id": "form-demo-b",
+    "version": "1",
+    "kind": "prior_authorization",
+    "entity": "case-b",
+    "current": true,
+    "sections": [
+      {
+        "key": "attachments",
+        "topic": "attachments",
+        "text": "Patient: Jordan Fiction; Member ID: FAKE-9900;\nFictional case B requests Cedar sleeve document review. Attached: measurement worksheet and signed referral."
+      }
+    ]
+  },
+  {
+    "doc_id": "glossary",
+    "version": "1",
+    "kind": "reference",
+    "entity": "lp17",
+    "current": true,
+    "sections": [
+      {
+        "key": "alias",
+        "topic": "scope",
+        "text": "The Lumen patch is the fictional legacy display name used on intake forms. Its document index entry links to the LP-17 policy packet."
+      }
+    ]
+  }
+]

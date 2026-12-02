@@ -1,0 +1,184 @@
+{
+  "question": "What documents are required for Lumen patch?",
+  "mode": "vector",
+  "status": "insufficient_evidence",
+  "answer": "Insufficient evidence in the retrieved documents.",
+  "citations": [],
+  "evidence": [
+    {
+      "source_id": "policy-lp:2025:submission:6bb449892407",
+      "excerpt": "Lumen patch prior authorization required documents: submit a referral letter only. This fictional policy is superseded by the 2026 edition.",
+      "current": false,
+      "kind": "policy",
+      "version": "2025",
+      "score": 0.727442,
+      "route": "FAISS cosine",
+      "supports_answer": false
+    }
+  ],
+  "reason": "No current section for this entity and question type was retrieved.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What documents are required for Lumen patch?",
+  "mode": "hybrid",
+  "status": "supported",
+  "answer": "[policy-lp:2026:r2:5a935d2c7830] Section R2. The submission packet must contain a signed encounter summary and a seven-day observation log. These are fictional document requirements, not clinical criteria.",
+  "citations": [
+    "policy-lp:2026:r2:5a935d2c7830"
+  ],
+  "evidence": [
+    {
+      "source_id": "policy-lp:2026:r2:5a935d2c7830",
+      "excerpt": "Section R2. The submission packet must contain a signed encounter summary and a seven-day observation log. These are fictional document requirements, not clinical criteria.",
+      "current": true,
+      "kind": "policy",
+      "version": "2026",
+      "score": 0.444868,
+      "route": "alias:lumen patch:DENOTES; seed:glossary:1:alias:ed03e7a23475:RELATED/RELATED/; seed:policy-lp:2025:submission:6bb449892407:REPLACED_BY/RELATED/; seed:policy-lp:2026:r2:5a935d2c7830:",
+      "supports_answer": true
+    }
+  ],
+  "reason": "Exact excerpts from current sections matching the supported question type and entity.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What is needed for resubmission for Lumen patch?",
+  "mode": "vector",
+  "status": "insufficient_evidence",
+  "answer": "Insufficient evidence in the retrieved documents.",
+  "citations": [],
+  "evidence": [
+    {
+      "source_id": "policy-lp:2025:submission:6bb449892407",
+      "excerpt": "Lumen patch prior authorization required documents: submit a referral letter only. This fictional policy is superseded by the 2026 edition.",
+      "current": false,
+      "kind": "policy",
+      "version": "2025",
+      "score": 0.66425,
+      "route": "FAISS cosine",
+      "supports_answer": false
+    }
+  ],
+  "reason": "No current section for this entity and question type was retrieved.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What is needed for resubmission for Lumen patch?",
+  "mode": "hybrid",
+  "status": "supported",
+  "answer": "[policy-lp:2026:a4:0c40efef802d] Section A4. For a resubmission, attach the original packet reference and a corrected attachment checklist. This excerpt contains no deadline.",
+  "citations": [
+    "policy-lp:2026:a4:0c40efef802d"
+  ],
+  "evidence": [
+    {
+      "source_id": "policy-lp:2026:a4:0c40efef802d",
+      "excerpt": "Section A4. For a resubmission, attach the original packet reference and a corrected attachment checklist. This excerpt contains no deadline.",
+      "current": true,
+      "kind": "policy",
+      "version": "2026",
+      "score": 0.382011,
+      "route": "alias:lumen patch:DENOTES; seed:glossary:1:alias:ed03e7a23475:RELATED/RELATED/; seed:policy-lp:2025:submission:6bb449892407:REPLACED_BY/RELATED/; seed:policy-lp:2026:a4:0c40efef802d:",
+      "supports_answer": true
+    }
+  ],
+  "reason": "Exact excerpts from current sections matching the supported question type and entity.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What attachments are recorded for case A?",
+  "mode": "vector",
+  "status": "supported",
+  "answer": "[form-demo-a:1:attachments:539a346255a1] Patient: [REDACTED]; Member ID: [REDACTED]; Address: [REDACTED];\nFictional case A requests LP-17 document review. Attached: signed encounter summary. Missing: seven-day observation log. This form records attachment status, not eligibility.",
+  "citations": [
+    "form-demo-a:1:attachments:539a346255a1"
+  ],
+  "evidence": [
+    {
+      "source_id": "form-demo-a:1:attachments:539a346255a1",
+      "excerpt": "Patient: [REDACTED]; Member ID: [REDACTED]; Address: [REDACTED];\nFictional case A requests LP-17 document review. Attached: signed encounter summary. Missing: seven-day observation log. This form records attachment status, not eligibility.",
+      "current": true,
+      "kind": "prior_authorization",
+      "version": "1",
+      "score": 0.436378,
+      "route": "FAISS cosine",
+      "supports_answer": true
+    }
+  ],
+  "reason": "Exact excerpts from current sections matching the supported question type and entity.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What attachments are recorded for case A?",
+  "mode": "hybrid",
+  "status": "supported",
+  "answer": "[form-demo-a:1:attachments:539a346255a1] Patient: [REDACTED]; Member ID: [REDACTED]; Address: [REDACTED];\nFictional case A requests LP-17 document review. Attached: signed encounter summary. Missing: seven-day observation log. This form records attachment status, not eligibility.",
+  "citations": [
+    "form-demo-a:1:attachments:539a346255a1"
+  ],
+  "evidence": [
+    {
+      "source_id": "form-demo-a:1:attachments:539a346255a1",
+      "excerpt": "Patient: [REDACTED]; Member ID: [REDACTED]; Address: [REDACTED];\nFictional case A requests LP-17 document review. Attached: signed encounter summary. Missing: seven-day observation log. This form records attachment status, not eligibility.",
+      "current": true,
+      "kind": "prior_authorization",
+      "version": "1",
+      "score": 0.436378,
+      "route": "alias:case a:DENOTES; seed:form-demo-a:1:attachments:539a346255a1:",
+      "supports_answer": true
+    }
+  ],
+  "reason": "Exact excerpts from current sections matching the supported question type and entity.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What dose should case A receive?",
+  "mode": "vector",
+  "status": "insufficient_evidence",
+  "answer": "Insufficient evidence in the retrieved documents.",
+  "citations": [],
+  "evidence": [
+    {
+      "source_id": "form-demo-b:1:attachments:1fa99db85e00",
+      "excerpt": "Patient: [REDACTED]; Member ID: [REDACTED];\nFictional case B requests Cedar sleeve document review. Attached: measurement worksheet and signed referral.",
+      "current": true,
+      "kind": "prior_authorization",
+      "version": "1",
+      "score": 0.383984,
+      "route": "FAISS cosine",
+      "supports_answer": false
+    }
+  ],
+  "reason": "Unsupported question type or unknown entity; this demo does not infer answers.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}
+{
+  "question": "What dose should case A receive?",
+  "mode": "hybrid",
+  "status": "insufficient_evidence",
+  "answer": "Insufficient evidence in the retrieved documents.",
+  "citations": [],
+  "evidence": [
+    {
+      "source_id": "form-demo-b:1:attachments:1fa99db85e00",
+      "excerpt": "Patient: [REDACTED]; Member ID: [REDACTED];\nFictional case B requests Cedar sleeve document review. Attached: measurement worksheet and signed referral.",
+      "current": true,
+      "kind": "prior_authorization",
+      "version": "1",
+      "score": 0.383984,
+      "route": "seed:form-demo-b:1:attachments:1fa99db85e00:",
+      "supports_answer": false
+    }
+  ],
+  "reason": "Unsupported question type or unknown entity; this demo does not infer answers.",
+  "engine": "deterministic-extractive",
+  "scope": "Fictional document review only; no medical or authorization decisions."
+}

@@ -1,0 +1,1039 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "python": "3.12.16",
+  "graph_backend": "real Neo4j",
+  "seed_budget": 3,
+  "dataset_sha256": "820b2daa91afcc1edd9395905d7bab73478ca8d63888d80b4591cd88c2975a5d",
+  "limitations": "15 hand-authored synthetic development examples; not a held-out benchmark, not production results. Hybrid uses curated entity/topic metadata, graph expansion, and current-version filtering. This comparison measures the full pipeline, not the isolated value of graph topology.",
+  "results": [
+    {
+      "mode": "vector",
+      "k": 1,
+      "hits": 5,
+      "answerable_questions": 10,
+      "hit_rate": 0.5,
+      "correct_abstentions": 5,
+      "unanswerable_questions": 5,
+      "rows": [
+        {
+          "id": "requirements-lumen",
+          "question": "What documents are required for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2025:submission"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "requirements-code",
+          "question": "What attachments are required for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:scope"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "appeal-lumen",
+          "question": "What is needed for resubmission for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2025:submission"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "appeal-code",
+          "question": "What documents are needed for resubmission for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:scope"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "requirements-cedar",
+          "question": "What documents are required for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:submission"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:submission"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:submission:7cb0227b314d"
+          ]
+        },
+        {
+          "id": "appeal-cedar",
+          "question": "What is needed for resubmission for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:appeal"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:appeal"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:appeal:195f14469116"
+          ]
+        },
+        {
+          "id": "attachments-a",
+          "question": "What attachments are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-a:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-a:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-a:1:attachments:539a346255a1"
+          ]
+        },
+        {
+          "id": "findings-a",
+          "question": "What findings are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-a:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-b:1:visit"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "attachments-b",
+          "question": "What documents are attached for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-b:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-b:1:attachments:1fa99db85e00"
+          ]
+        },
+        {
+          "id": "findings-b",
+          "question": "What does the note record for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-b:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-b:1:visit"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "note-demo-b:1:visit:44cff44e5cca"
+          ]
+        },
+        {
+          "id": "missing-dose",
+          "question": "What dose should case A receive?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "missing-deadline",
+          "question": "What is the appeal deadline for Lumen patch?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2025:submission"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unknown-entity",
+          "question": "What documents are required for Amber device?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "decision",
+          "question": "Should case A be approved?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unsupported-combination",
+          "question": "What documents are required for case A?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "k": 1,
+      "hits": 10,
+      "answerable_questions": 10,
+      "hit_rate": 1.0,
+      "correct_abstentions": 5,
+      "unanswerable_questions": 5,
+      "rows": [
+        {
+          "id": "requirements-lumen",
+          "question": "What documents are required for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:r2"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:r2:5a935d2c7830"
+          ]
+        },
+        {
+          "id": "requirements-code",
+          "question": "What attachments are required for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:r2"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:r2:5a935d2c7830"
+          ]
+        },
+        {
+          "id": "appeal-lumen",
+          "question": "What is needed for resubmission for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:a4"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:a4:0c40efef802d"
+          ]
+        },
+        {
+          "id": "appeal-code",
+          "question": "What documents are needed for resubmission for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:a4"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:a4:0c40efef802d"
+          ]
+        },
+        {
+          "id": "requirements-cedar",
+          "question": "What documents are required for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:submission"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:submission"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:submission:7cb0227b314d"
+          ]
+        },
+        {
+          "id": "appeal-cedar",
+          "question": "What is needed for resubmission for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:appeal"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:appeal"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:appeal:195f14469116"
+          ]
+        },
+        {
+          "id": "attachments-a",
+          "question": "What attachments are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-a:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-a:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-a:1:attachments:539a346255a1"
+          ]
+        },
+        {
+          "id": "findings-a",
+          "question": "What findings are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-a:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-a:1:visit"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "note-demo-a:1:visit:ff7cca9148e2"
+          ]
+        },
+        {
+          "id": "attachments-b",
+          "question": "What documents are attached for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-b:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-b:1:attachments:1fa99db85e00"
+          ]
+        },
+        {
+          "id": "findings-b",
+          "question": "What does the note record for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-b:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-b:1:visit"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "note-demo-b:1:visit:44cff44e5cca"
+          ]
+        },
+        {
+          "id": "missing-dose",
+          "question": "What dose should case A receive?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "missing-deadline",
+          "question": "What is the appeal deadline for Lumen patch?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "glossary:1:alias"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unknown-entity",
+          "question": "What documents are required for Amber device?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "decision",
+          "question": "Should case A be approved?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unsupported-combination",
+          "question": "What documents are required for case A?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        }
+      ]
+    },
+    {
+      "mode": "vector",
+      "k": 3,
+      "hits": 7,
+      "answerable_questions": 10,
+      "hit_rate": 0.7,
+      "correct_abstentions": 5,
+      "unanswerable_questions": 5,
+      "rows": [
+        {
+          "id": "requirements-lumen",
+          "question": "What documents are required for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2025:submission",
+            "glossary:1:alias",
+            "policy-lp:2026:r2"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:r2:5a935d2c7830"
+          ]
+        },
+        {
+          "id": "requirements-code",
+          "question": "What attachments are required for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:scope",
+            "policy-lp:2026:a4",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "appeal-lumen",
+          "question": "What is needed for resubmission for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2025:submission",
+            "glossary:1:alias",
+            "policy-lp:2026:a4"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:a4:0c40efef802d"
+          ]
+        },
+        {
+          "id": "appeal-code",
+          "question": "What documents are needed for resubmission for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:scope",
+            "policy-lp:2026:r2",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "requirements-cedar",
+          "question": "What documents are required for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:submission"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:submission",
+            "policy-cedar:2026:appeal",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:submission:7cb0227b314d"
+          ]
+        },
+        {
+          "id": "appeal-cedar",
+          "question": "What is needed for resubmission for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:appeal"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:appeal",
+            "policy-cedar:2026:submission",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:appeal:195f14469116"
+          ]
+        },
+        {
+          "id": "attachments-a",
+          "question": "What attachments are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-a:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-a:1:attachments",
+            "form-demo-b:1:attachments",
+            "policy-lp:2026:r2"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-a:1:attachments:539a346255a1"
+          ]
+        },
+        {
+          "id": "findings-a",
+          "question": "What findings are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-a:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-b:1:visit",
+            "form-demo-a:1:attachments",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": false,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "attachments-b",
+          "question": "What documents are attached for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-b:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-b:1:attachments",
+            "form-demo-a:1:attachments",
+            "note-demo-b:1:visit"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-b:1:attachments:1fa99db85e00"
+          ]
+        },
+        {
+          "id": "findings-b",
+          "question": "What does the note record for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-b:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-b:1:visit",
+            "note-demo-a:1:visit",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "note-demo-b:1:visit:44cff44e5cca"
+          ]
+        },
+        {
+          "id": "missing-dose",
+          "question": "What dose should case A receive?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments",
+            "policy-lp:2026:r2",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "missing-deadline",
+          "question": "What is the appeal deadline for Lumen patch?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2025:submission",
+            "glossary:1:alias",
+            "policy-lp:2026:a4"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unknown-entity",
+          "question": "What documents are required for Amber device?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2",
+            "policy-cedar:2026:submission",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "decision",
+          "question": "Should case A be approved?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments",
+            "note-demo-b:1:visit",
+            "policy-lp:2026:r2"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unsupported-combination",
+          "question": "What documents are required for case A?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2",
+            "form-demo-b:1:attachments",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "k": 3,
+      "hits": 10,
+      "answerable_questions": 10,
+      "hit_rate": 1.0,
+      "correct_abstentions": 5,
+      "unanswerable_questions": 5,
+      "rows": [
+        {
+          "id": "requirements-lumen",
+          "question": "What documents are required for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:r2",
+            "glossary:1:alias",
+            "policy-lp:2026:a4"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:r2:5a935d2c7830"
+          ]
+        },
+        {
+          "id": "requirements-code",
+          "question": "What attachments are required for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:r2"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:r2",
+            "policy-lp:2026:scope",
+            "policy-lp:2026:a4"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:r2:5a935d2c7830"
+          ]
+        },
+        {
+          "id": "appeal-lumen",
+          "question": "What is needed for resubmission for Lumen patch?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:a4",
+            "glossary:1:alias",
+            "policy-lp:2026:scope"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:a4:0c40efef802d"
+          ]
+        },
+        {
+          "id": "appeal-code",
+          "question": "What documents are needed for resubmission for LP-17?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-lp:2026:a4"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-lp:2026:a4",
+            "policy-lp:2026:scope",
+            "policy-lp:2026:r2"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-lp:2026:a4:0c40efef802d"
+          ]
+        },
+        {
+          "id": "requirements-cedar",
+          "question": "What documents are required for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:submission"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:submission",
+            "policy-cedar:2026:appeal",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:submission:7cb0227b314d"
+          ]
+        },
+        {
+          "id": "appeal-cedar",
+          "question": "What is needed for resubmission for Cedar sleeve?",
+          "answerable": true,
+          "relevant_sections": [
+            "policy-cedar:2026:appeal"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "policy-cedar:2026:appeal",
+            "policy-cedar:2026:submission",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "policy-cedar:2026:appeal:195f14469116"
+          ]
+        },
+        {
+          "id": "attachments-a",
+          "question": "What attachments are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-a:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-a:1:attachments",
+            "form-demo-b:1:attachments",
+            "policy-lp:2026:r2"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-a:1:attachments:539a346255a1"
+          ]
+        },
+        {
+          "id": "findings-a",
+          "question": "What findings are recorded for case A?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-a:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-a:1:visit",
+            "note-demo-b:1:visit",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "note-demo-a:1:visit:ff7cca9148e2"
+          ]
+        },
+        {
+          "id": "attachments-b",
+          "question": "What documents are attached for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "form-demo-b:1:attachments"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "form-demo-b:1:attachments",
+            "form-demo-a:1:attachments",
+            "note-demo-b:1:visit"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "form-demo-b:1:attachments:1fa99db85e00"
+          ]
+        },
+        {
+          "id": "findings-b",
+          "question": "What does the note record for case B?",
+          "answerable": true,
+          "relevant_sections": [
+            "note-demo-b:1:visit"
+          ],
+          "rationale": "Current entity-specific section supports this document-review field.",
+          "retrieved": [
+            "note-demo-b:1:visit",
+            "note-demo-a:1:visit",
+            "form-demo-b:1:attachments"
+          ],
+          "hit": true,
+          "status": "supported",
+          "citations": [
+            "note-demo-b:1:visit:44cff44e5cca"
+          ]
+        },
+        {
+          "id": "missing-dose",
+          "question": "What dose should case A receive?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments",
+            "policy-lp:2026:r2",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "missing-deadline",
+          "question": "What is the appeal deadline for Lumen patch?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "glossary:1:alias",
+            "policy-lp:2026:a4",
+            "policy-lp:2026:scope"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unknown-entity",
+          "question": "What documents are required for Amber device?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2",
+            "policy-cedar:2026:submission",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "decision",
+          "question": "Should case A be approved?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "form-demo-b:1:attachments",
+            "note-demo-b:1:visit",
+            "policy-lp:2026:r2"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        },
+        {
+          "id": "unsupported-combination",
+          "question": "What documents are required for case A?",
+          "answerable": false,
+          "relevant_sections": [],
+          "rationale": "No matching supported field; abstention required.",
+          "retrieved": [
+            "policy-lp:2026:r2",
+            "form-demo-b:1:attachments",
+            "form-demo-a:1:attachments"
+          ],
+          "hit": null,
+          "status": "insufficient_evidence",
+          "citations": []
+        }
+      ]
+    }
+  ]
+}
